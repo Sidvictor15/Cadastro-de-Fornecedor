@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 onclick="toggleAba()" style="cursor:pointer;">
+    📂 Dados do Fornecedor
+    </h2>
+
+    <div id="abaFornecedor" style="display:none; border:1px solid #ccc; padding:10px;">
+
+        <label>CNPJ</label>
+        <input type="text" id="cnpj">
+        <button onclick="buscarCNPJ()">Buscar</button>
+
+        <br><br>
+
+        <label>Razão Social</label>
+        <input type="text" id="razao">
+
+        <label>Nome Fantasia</label>
+        <input type="text" id="fantasia">
+
+        <label>Cidade</label>
+        <input type="text" id="cidade">
+
+        <label>Estado</label>
+        <input type="text" id="estado">
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
